@@ -1,3 +1,4 @@
+import { Button } from "../components/Button";
 import { Categories } from "../components/Categories";
 import { Header } from "../components/Header";
 import { Menu } from "../components/Menu";
@@ -12,7 +13,6 @@ import {
 
 export function Main() {
   return (
-    // eslint-disable-next-line react/react-in-jsx-scope
     <>
       <Container>
         <Header />
@@ -27,7 +27,11 @@ export function Main() {
       </Container>
 
       <Footer>
-        <FooterContainer></FooterContainer>
+        <FooterContainer>
+          <Button onPress={() => alert("novo pedido")}>
+            Novo Pedido
+          </Button>
+        </FooterContainer>
       </Footer>
     </>
   );
